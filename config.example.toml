@@ -1,0 +1,14 @@
+# Notion Editorial Workflow — Example Configuration
+# Copy this file to config.toml and fill in your actual values.
+# config.toml is git-ignored and will never be committed.
+
+[notion]
+api_key = ""                 # Your Notion API Key (starts with ntn_ or secret_)
+database_id = ""             # Your Notion Database ID (32-char hex from the DB URL)
+status_property = "Status"   # Name of the Status select property in your DB
+title_property = "Title"     # Name of the Title property in your DB
+
+[workflow]
+topic_count = 3              # Number of topics to generate per run
+generation_lang = "zh-CN"    # Language for generated content (zh-CN / en / ja / etc.)
+max_review_rounds = 5        # Max self-review iterations before escalating to human

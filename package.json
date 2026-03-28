@@ -1,0 +1,25 @@
+{
+  "name": "notion-editorial-workflow",
+  "version": "1.0.0",
+  "description": "Agent-native editorial pipeline for Notion. Automatically generates topics, drafts articles, and runs multi-round self-review loops via cron schedules.",
+  "keywords": [
+    "notion",
+    "editorial",
+    "workflow",
+    "agent-native",
+    "writing",
+    "automation",
+    "content-creation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "requirements.txt",
+    "config.example.toml",
+    "assets/",
+    "scripts/",
+    "src/"
+  ]
+}

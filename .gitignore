@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+config.toml
+config.yaml
+config.yml
+config.json
+secrets.*
+*.secret
+
+# Runtime artifacts
+*.log
+*.sqlite
+*.db
+tmp/
+cache/
+artifacts/
+state/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Skill-specific local content
+references/private/
+exports/
+processed_pages.json
+
